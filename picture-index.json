@@ -1,298 +1,1010 @@
 [
-  {
-    "file": "recent_roses_july2026.jpg",
-    "date": "2026-07",
-    "title": "薔薇 2026年7月",
-    "category": "町語",
-    "where": "東",
-    "keywords": "薔花香夏"
-  },
-  {
-    "file": "paellas.jpg",
-    "date": "2026-06",
-    "title": "パエリア——薪で炊く市づくり",
-    "category": "市町",
-    "where": "東",
-    "keywords": "祭市薪米顔"
-  },
-  {
-    "file": "roses 20260529.png",
-    "date": "2026-05-29",
-    "title": "薔薇",
-    "category": "町",
-    "where": "東",
-    "keywords": "花春色薔"
-  },
-  {
-    "file": "Anthroslan202605.png",
-    "date": "2026-05",
-    "title": "Anthropic × ダンクソフト",
-    "category": "認語",
-    "where": "東",
-    "keywords": "AI認縁"
-  },
-  {
-    "file": "MYROSES.jpg",
-    "date": "2026-05",
-    "title": "我が家の薔薇",
-    "category": "町",
-    "where": "東",
-    "keywords": "花薔色香"
-  },
-  {
-    "file": "SHURI-JO OKINAWA2026.jpg",
-    "date": "2026",
-    "title": "首里城 沖縄 2026",
-    "category": "町語",
-    "where": "沖",
-    "keywords": "城沖復歴"
-  },
-  {
-    "file": "KANDAFESTIVAL202505.jpg",
-    "date": "2025-05",
-    "title": "神田祭",
-    "category": "町市語",
-    "where": "東",
-    "keywords": "祭神市縁伝"
-  },
-  {
-    "file": "MT FUJI20240108.jpg",
-    "date": "2024-01-08",
-    "title": "富士山",
-    "category": "町",
-    "where": "富",
-    "keywords": "富山雪景"
-  },
-  {
-    "file": "DRAGON KENNNIJI-TEMPLE KYOTO 20240103.jpg",
-    "date": "2024-01-03",
-    "title": "建仁寺の龍 京都",
-    "category": "町語",
-    "where": "京",
-    "keywords": "龍寺京新"
-  },
-  {
-    "file": "MY ID OF IT HISTORY.jpg",
-    "date": "2024",
-    "title": "IT歴史の証明——1987 IT-Specialist から デジタル庁委員まで",
-    "category": "認語",
-    "where": "東",
-    "keywords": "証資歴認専"
-  },
-  {
-    "file": "NO RAIN-NO RAIBOWS 20231029.jpg",
-    "date": "2023-10-29",
-    "title": "No rain, No rainbows",
-    "category": "語",
-    "where": "東",
-    "keywords": "虹雨言"
-  },
-  {
-    "file": "INDIGO FRESH COLOURFUL 20221028.jpg",
-    "date": "2022-10-28",
-    "title": "藍 FRESH COLOURFUL",
-    "category": "町市",
-    "where": "東",
-    "keywords": "藍色鮮彩"
-  },
-  {
-    "file": "INDIGO FRESH COLOURFUL 20221028-2.jpg",
-    "date": "2022-10-28",
-    "title": "藍 FRESH COLOURFUL 2",
-    "category": "町市",
-    "where": "東",
-    "keywords": "藍色鮮彩"
-  },
-  {
-    "file": "INDIGO FARM OF MY OFFICE TERRACE 2022-06-10.jpg",
-    "date": "2022-06-10",
-    "title": "オフィステラスの藍農園",
-    "category": "町市",
-    "where": "東",
-    "keywords": "藍農育色"
-  },
-  {
-    "file": "No rain,-No rainbows OKINAWA 20211223.jpg",
-    "date": "2021-12-23",
-    "title": "No rain, No rainbows 沖縄",
-    "category": "語町",
-    "where": "沖",
-    "keywords": "虹雨沖"
-  },
-  {
-    "file": "WITH YOYOMA 20211108.jpg",
-    "date": "2021-11-08",
-    "title": "ヨーヨー・マ 無伴奏チェロ組曲 全曲——沖縄アリーナ最前列",
-    "category": "語町",
-    "where": "沖",
-    "keywords": "楽演Bach弦縁"
-  },
-  {
-    "file": "Volunteers of TOKYO Olympic 20210904 MAKUHARI VENUE.jpg",
-    "date": "2021-09-04",
-    "title": "東京五輪ボランティア 幕張会場",
-    "category": "町市",
-    "where": "幕",
-    "keywords": "五志幕"
-  },
-  {
-    "file": "Volunteers of TOKYO Olympic 20210904 MAKUHARI VENUE CENTER 20210829.jpg",
-    "date": "2021-08-29",
-    "title": "東京五輪ボランティア 幕張センター",
-    "category": "町市",
-    "where": "幕",
-    "keywords": "五志幕仲"
-  },
-  {
-    "file": "Volunteers of TOKYO Olympic 20210904 MAKUHARI VENUE Press Room 2021-08-29.jpg",
-    "date": "2021-08-29",
-    "title": "東京五輪ボランティア 幕張プレスルーム",
-    "category": "町市",
-    "where": "幕",
-    "keywords": "五志幕報"
-  },
-  {
-    "file": "Perticipation TOKYO Olympic 20210814.jpg",
-    "date": "2021-08-14",
-    "title": "東京オリンピック参加",
-    "category": "町市",
-    "where": "東",
-    "keywords": "五祭参"
-  },
-  {
-    "file": "SUNSET TOYOSU 2021-08-05.jpg",
-    "date": "2021-08-05",
-    "title": "豊洲サンセット",
-    "category": "町",
-    "where": "東",
-    "keywords": "夕海光"
-  },
-  {
-    "file": "RAINBOWS above The Olympic Village 2021-07-27.jpg",
-    "date": "2021-07-27",
-    "title": "虹、オリンピックヴィレッジの上に",
-    "category": "町市",
-    "where": "東",
-    "keywords": "虹五祭空"
-  },
-  {
-    "file": "Good vibes attract good lives 2020-12-22.jpg",
-    "date": "2020-12-22",
-    "title": "笑う門には福来る——冬至のお飾り",
-    "category": "町語",
-    "where": "東",
-    "keywords": "福笑冬飾慣"
-  },
-  {
-    "file": "せーふぁーうたき（斎場御嶽 20201119.jpg",
-    "date": "2020-11-19",
-    "title": "斎場御嶽",
-    "category": "町語",
-    "where": "沖",
-    "keywords": "聖沖史祈"
-  },
-  {
-    "file": "MATUE LIGHTUP PARK 20191121.jpg",
-    "date": "2019-11-21",
-    "title": "松江ライトアップパーク",
-    "category": "町",
-    "where": "松",
-    "keywords": "光夜城水"
-  },
-  {
-    "file": "LONDON ATP FINAL 20191118.jpg",
-    "date": "2019-11-18",
-    "title": "ATPファイナル決勝——ロンドン、従兄弟の和食",
-    "category": "語町",
-    "where": "倫",
-    "keywords": "球決縁食旅"
-  },
-  {
-    "file": "The Emperor's Enthronement Ceremony 2019-10-23.jpg",
-    "date": "2019-10-23",
-    "title": "即位の礼 翌朝の日の出——分散する光",
-    "category": "町語",
-    "where": "東",
-    "keywords": "礼朝日光分"
-  },
-  {
-    "file": "IT AWARD 2019-06-08 TORANOMON-HALL (FROM MITI).jpg",
-    "date": "2019-06-08",
-    "title": "IT表彰 虎ノ門ホール（経産省）",
-    "category": "認市語",
-    "where": "東",
-    "keywords": "賞認政技"
-  },
-  {
-    "file": "BIG RAINBOW TOYOSU 2019-3-16.png",
-    "date": "2019-03-16",
-    "title": "豊洲の大きな虹",
-    "category": "町",
-    "where": "東",
-    "keywords": "虹空海光"
-  },
-  {
-    "file": "Rising power 2018-11-1.jpg",
-    "date": "2018-11-01",
-    "title": "富士山の気——雲を二分する力",
-    "category": "町語",
-    "where": "富",
-    "keywords": "富気雲力霊"
-  },
-  {
-    "file": "NASUKOGEN KAIKO BRIDGE 2018-10-07.jpg",
-    "date": "2018-10-07",
-    "title": "那須高原 回顧の吊橋",
-    "category": "町",
-    "where": "那",
-    "keywords": "橋秋谷景"
-  },
-  {
-    "file": "HALO 2018-06-30.jpg",
-    "date": "2018-06-30",
-    "title": "日暈——太陽の周りの虹の輪",
-    "category": "町",
-    "where": "東",
-    "keywords": "日暈虹光天"
-  },
-  {
-    "file": "DIGITAL RE-Creation 2018-06-19.jpg",
-    "date": "2018-06-19",
-    "title": "DIGITAL RE-Creation——場所と時間を超えた働き方",
-    "category": "市語",
-    "where": "東",
-    "keywords": "働創螺SDG豊"
-  },
-  {
-    "file": "CARP STREAMERS 2018-04-30.jpg",
-    "date": "2018-04-30",
-    "title": "鯉のぼり",
-    "category": "町",
-    "where": "東",
-    "keywords": "鯉空風祝"
-  },
-  {
-    "file": "ATAMI PLUM GARDEN 2018-03-02.png",
-    "date": "2018-03-02",
-    "title": "熱海梅園",
-    "category": "町",
-    "where": "熱",
-    "keywords": "梅春花香"
-  },
-  {
-    "file": "TOKYO LIFE WORK BALANCE AWARD CEREMONY WITH TOKYO GOVERNER.jpg",
-    "date": "2018-02-01",
-    "title": "東京ライフワークバランス表彰式——小池都知事と",
-    "category": "市町語",
-    "where": "東",
-    "keywords": "働均賞政縁"
-  },
-  {
-    "file": "200206 WC2002 Final YOKOHAMA.jpg",
-    "date": "2002-06",
-    "title": "2002 W杯決勝 横浜——富士山",
-    "category": "語町",
-    "where": "横",
-    "keywords": "杯決富山史"
-  }
+ {
+  "file": "blinds-light-20261201.jpg",
+  "date": "2026-12-01",
+  "title": "ブラインド越しの陽——水面に光の道",
+  "category": "町語",
+  "where": "東",
+  "keywords": "陽窓水光"
+ },
+ {
+  "file": "okinawa-46.jpg",
+  "date": "2026-11-26",
+  "title": "海の方を指さして案内してくれるYさん",
+  "category": "語市",
+  "where": "沖",
+  "keywords": "案海縁"
+ },
+ {
+  "file": "okinawa-47.jpg",
+  "date": "2026-11-26",
+  "title": "ジ・ウザテラスのメインプール",
+  "category": "町",
+  "where": "沖",
+  "keywords": "泳椰海"
+ },
+ {
+  "file": "okinawa-48.jpg",
+  "date": "2026-11-26",
+  "title": "大きな木の下のプライベートプール",
+  "category": "町",
+  "where": "沖",
+  "keywords": "樹泳静"
+ },
+ {
+  "file": "okinawa-49.jpg",
+  "date": "2026-11-26",
+  "title": "赤瓦のヴィラの前で",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "瓦泳二"
+ },
+ {
+  "file": "okinawa-50.jpg",
+  "date": "2026-11-26",
+  "title": "部瀬名岬から見た最後の夜の月",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "月海夜"
+ },
+ {
+  "file": "okinawa-51.jpg",
+  "date": "2026-11-26",
+  "title": "毎晩届くカード——月齢15.8",
+  "category": "語",
+  "where": "沖",
+  "keywords": "月暦札"
+ },
+ {
+  "file": "okinawa-39.jpg",
+  "date": "2026-11-24",
+  "title": "昨日の蝶が、今日は手の中に",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "蝶手縁"
+ },
+ {
+  "file": "okinawa-40.jpg",
+  "date": "2026-11-24",
+  "title": "イチグスクモード pop up「鼻を添える」",
+  "category": "市町",
+  "where": "沖",
+  "keywords": "蝶花市"
+ },
+ {
+  "file": "okinawa-41.jpg",
+  "date": "2026-11-24",
+  "title": "「鼻を添える」のポスター",
+  "category": "市町",
+  "where": "沖",
+  "keywords": "蝶花黄"
+ },
+ {
+  "file": "okinawa-42.jpg",
+  "date": "2026-11-24",
+  "title": "黄色い花とオオゴマダラの絵",
+  "category": "町",
+  "where": "沖",
+  "keywords": "蝶黄画"
+ },
+ {
+  "file": "okinawa-43.jpg",
+  "date": "2026-11-24",
+  "title": "百名伽藍の昼",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "膳縁昼"
+ },
+ {
+  "file": "okinawa-44.jpg",
+  "date": "2026-11-24",
+  "title": "百名伽藍の竹かごの膳",
+  "category": "町",
+  "where": "沖",
+  "keywords": "膳竹海"
+ },
+ {
+  "file": "okinawa-45.jpg",
+  "date": "2026-11-24",
+  "title": "斎場御嶽 工事のご案内",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "聖閉工"
+ },
+ {
+  "file": "okinawa-18.jpg",
+  "date": "2026-11-23",
+  "title": "駐車場の出口",
+  "category": "語",
+  "where": "沖",
+  "keywords": "出車道"
+ },
+ {
+  "file": "okinawa-19.jpg",
+  "date": "2026-11-23",
+  "title": "妻の読みで選んだ、反対側の広い駐車場",
+  "category": "語",
+  "where": "沖",
+  "keywords": "車読広"
+ },
+ {
+  "file": "okinawa-20.jpg",
+  "date": "2026-11-23",
+  "title": "咖喱遊戯——Don't think! Eat!!",
+  "category": "町",
+  "where": "沖",
+  "keywords": "咖喱遊"
+ },
+ {
+  "file": "okinawa-21.jpg",
+  "date": "2026-11-23",
+  "title": "咖喱遊戯の手書きメニュー",
+  "category": "町",
+  "where": "沖",
+  "keywords": "咖書品"
+ },
+ {
+  "file": "okinawa-22.jpg",
+  "date": "2026-11-23",
+  "title": "3種がけのカレー",
+  "category": "町",
+  "where": "沖",
+  "keywords": "咖彩混"
+ },
+ {
+  "file": "okinawa-23.jpg",
+  "date": "2026-11-23",
+  "title": "チャンプルーのように全部混ぜたあと",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "混咖和"
+ },
+ {
+  "file": "okinawa-24.jpg",
+  "date": "2026-11-23",
+  "title": "咖喱遊戯の入口",
+  "category": "町",
+  "where": "沖",
+  "keywords": "咖門遊"
+ },
+ {
+  "file": "okinawa-25.jpg",
+  "date": "2026-11-23",
+  "title": "空に反り返る首里城の城壁",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "城壁波空"
+ },
+ {
+  "file": "okinawa-26.jpg",
+  "date": "2026-11-23",
+  "title": "城壁沿いの下り道、遠くに那覇の海",
+  "category": "町",
+  "where": "沖",
+  "keywords": "城道海"
+ },
+ {
+  "file": "okinawa-27.jpg",
+  "date": "2026-11-23",
+  "title": "13時27分、入場を待つ列",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "時列待"
+ },
+ {
+  "file": "okinawa-28.jpg",
+  "date": "2026-11-23",
+  "title": "古い石の基壇の向こうに、よみがえった正殿",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "城殿復石"
+ },
+ {
+  "file": "okinawa-29.jpg",
+  "date": "2026-11-23",
+  "title": "正殿の屋根の龍頭",
+  "category": "町",
+  "where": "沖",
+  "keywords": "龍瓦城"
+ },
+ {
+  "file": "okinawa-30.jpg",
+  "date": "2026-11-23",
+  "title": "朱の柱の陰の消火器",
+  "category": "語",
+  "where": "沖",
+  "keywords": "朱守柱"
+ },
+ {
+  "file": "okinawa-31.jpg",
+  "date": "2026-11-23",
+  "title": "中山世土の扁額と玉座",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "龍座額城"
+ },
+ {
+  "file": "okinawa-32.jpg",
+  "date": "2026-11-23",
+  "title": "城壁の上から、正殿越しに那覇の海",
+  "category": "町",
+  "where": "沖",
+  "keywords": "城海街"
+ },
+ {
+  "file": "okinawa-33.jpg",
+  "date": "2026-11-23",
+  "title": "声をかけてくれたスタッフさんと",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "縁声桃"
+ },
+ {
+  "file": "okinawa-34.jpg",
+  "date": "2026-11-23",
+  "title": "金色に光るオオゴマダラの蛹",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "蛹金蝶"
+ },
+ {
+  "file": "okinawa-35.jpg",
+  "date": "2026-11-23",
+  "title": "首里の住宅街のオオゴマダラ",
+  "category": "町",
+  "where": "沖",
+  "keywords": "蝶花白"
+ },
+ {
+  "file": "okinawa-36.jpg",
+  "date": "2026-11-23",
+  "title": "継世門——世を継ぐ門",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "門継城世"
+ },
+ {
+  "file": "okinawa-37.jpg",
+  "date": "2026-11-23",
+  "title": "美福門の案内板",
+  "category": "町",
+  "where": "沖",
+  "keywords": "門図城"
+ },
+ {
+  "file": "okinawa-38.jpg",
+  "date": "2026-11-23",
+  "title": "正殿前で重なった二頭のオオゴマダラ",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "蝶心朱"
+ },
+ {
+  "file": "okinawa-00.jpg",
+  "date": "2026-11-19",
+  "title": "出発の朝、豊洲の夜明け（撮影：妻）",
+  "category": "語町",
+  "where": "東",
+  "keywords": "暁窓発"
+ },
+ {
+  "file": "okinawa-00b.jpg",
+  "date": "2026-11-19",
+  "title": "出発の朝、豊洲のバス乗り場——旅するRe-Creatorは、ここから",
+  "category": "語町",
+  "where": "東",
+  "keywords": "発旅鞄"
+ },
+ {
+  "file": "koto-01.jpg",
+  "date": "2026-11",
+  "title": "中川船番所資料館——観覧券は広重の「中川口」",
+  "category": "町語",
+  "where": "東",
+  "keywords": "番川券広"
+ },
+ {
+  "file": "koto-02.jpg",
+  "date": "2026-11",
+  "title": "再現された中川番所",
+  "category": "町語",
+  "where": "東",
+  "keywords": "番改江荷"
+ },
+ {
+  "file": "koto-03.jpg",
+  "date": "2026-11",
+  "title": "中川の岸のアオサギ",
+  "category": "町",
+  "where": "東",
+  "keywords": "鷺川水岸"
+ },
+ {
+  "file": "koto-04.jpg",
+  "date": "2026-11",
+  "title": "清澄庭園——岩崎弥太郎が集めた石",
+  "category": "町語",
+  "where": "東",
+  "keywords": "庭石松塔"
+ },
+ {
+  "file": "okinawa-01.jpg",
+  "date": "2026-11",
+  "title": "ヌチガフウのスバ定食",
+  "category": "町",
+  "where": "沖",
+  "keywords": "蕎膳沖"
+ },
+ {
+  "file": "okinawa-02.jpg",
+  "date": "2026-11",
+  "title": "赤いハイビスカスしょうゆ",
+  "category": "町",
+  "where": "沖",
+  "keywords": "赤醤花"
+ },
+ {
+  "file": "okinawa-03.jpg",
+  "date": "2026-11",
+  "title": "万座毛の石碑——由来は四言語で",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "碑言座"
+ },
+ {
+  "file": "okinawa-04.jpg",
+  "date": "2026-11",
+  "title": "万座毛、象の鼻の岩と波",
+  "category": "町",
+  "where": "沖",
+  "keywords": "崖波象海"
+ },
+ {
+  "file": "okinawa-05.jpg",
+  "date": "2026-11",
+  "title": "sunny kitchen のパンケーキ",
+  "category": "町",
+  "where": "沖",
+  "keywords": "甘朝鈴"
+ },
+ {
+  "file": "okinawa-06.jpg",
+  "date": "2026-11",
+  "title": "海辺の芝生と松",
+  "category": "町",
+  "where": "沖",
+  "keywords": "芝海松"
+ },
+ {
+  "file": "okinawa-07.jpg",
+  "date": "2026-11",
+  "title": "キャベツの葉のような蝶",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "蝶緑色"
+ },
+ {
+  "file": "okinawa-08.jpg",
+  "date": "2026-11",
+  "title": "カラフルに光るバッタ",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "虫緑光"
+ },
+ {
+  "file": "okinawa-09.jpg",
+  "date": "2026-11",
+  "title": "中庭のガーデンウェディング",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "婚庭祝"
+ },
+ {
+  "file": "okinawa-10.jpg",
+  "date": "2026-11",
+  "title": "テラスクラブ アット ブセナのプールサイド",
+  "category": "町",
+  "where": "沖",
+  "keywords": "泳椰空"
+ },
+ {
+  "file": "okinawa-11.jpg",
+  "date": "2026-11",
+  "title": "ロビーでの偶然の再会",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "逢偶縁"
+ },
+ {
+  "file": "okinawa-12.jpg",
+  "date": "2026-11",
+  "title": "クリスマスツリーの前で記念の一枚",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "逢樹縁"
+ },
+ {
+  "file": "okinawa-13.jpg",
+  "date": "2026-11",
+  "title": "立ち話のつもりが30分に",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "話逢縁"
+ },
+ {
+  "file": "okinawa-14.jpg",
+  "date": "2026-11",
+  "title": "洗濯機の「End」が、次のStartに",
+  "category": "語",
+  "where": "沖",
+  "keywords": "終始機"
+ },
+ {
+  "file": "okinawa-15.jpg",
+  "date": "2026-11",
+  "title": "ハイビスカスのブレンド茶「Beauty」",
+  "category": "町",
+  "where": "沖",
+  "keywords": "茶花美"
+ },
+ {
+  "file": "okinawa-16.jpg",
+  "date": "2026-11",
+  "title": "部屋から見えた花火——夜の額縁",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "火夜窓"
+ },
+ {
+  "file": "okinawa-17.jpg",
+  "date": "2026-11",
+  "title": "新しくなったレンタルラケットとボール",
+  "category": "町",
+  "where": "沖",
+  "keywords": "球拍新"
+ },
+ {
+  "file": "tennis-01.jpg",
+  "date": "2026-11",
+  "title": "強風に逆光——最終戦のコート",
+  "category": "語町",
+  "where": "戸",
+  "keywords": "球風光"
+ },
+ {
+  "file": "tennis-02.jpg",
+  "date": "2026-11",
+  "title": "蛍光イエローのネックウォーマー",
+  "category": "語町",
+  "where": "戸",
+  "keywords": "球黄首"
+ },
+ {
+  "file": "rainbow-toyosu-20261013.jpg",
+  "date": "2026-10-13",
+  "title": "途切れない虹——豊洲、自宅の窓から",
+  "category": "町語",
+  "where": "東",
+  "keywords": "虹雨窓夕"
+ },
+ {
+  "file": "izuu-01.jpg",
+  "date": "2026-10",
+  "title": "いづうの鯖寿司——昼は車の中で",
+  "category": "町",
+  "where": "京",
+  "keywords": "鯖寿車昼"
+ },
+ {
+  "file": "lacollina-01.jpg",
+  "date": "2026-10",
+  "title": "雨のラ コリーナ近江八幡——草屋根の本館",
+  "category": "町市",
+  "where": "近",
+  "keywords": "草屋雨菓"
+ },
+ {
+  "file": "lacollina-02.jpg",
+  "date": "2026-10",
+  "title": "ガラス越しのバウムクーヘン工房",
+  "category": "市町",
+  "where": "近",
+  "keywords": "工硝焼人"
+ },
+ {
+  "file": "lacollina-03.jpg",
+  "date": "2026-10",
+  "title": "壁一面の和菓子の木型",
+  "category": "町語",
+  "where": "近",
+  "keywords": "型木菓憶"
+ },
+ {
+  "file": "lacollina-04.jpg",
+  "date": "2026-10",
+  "title": "焼きたてのバウムクーヘンと紅茶",
+  "category": "町",
+  "where": "近",
+  "keywords": "焼菓茶"
+ },
+ {
+  "file": "omihachiman-01.jpg",
+  "date": "2026-10",
+  "title": "八幡山ロープウェー——「今、出ます」",
+  "category": "語町",
+  "where": "近",
+  "keywords": "索山乗今"
+ },
+ {
+  "file": "omihachiman-02.jpg",
+  "date": "2026-10",
+  "title": "雲が切れて、琵琶湖",
+  "category": "町",
+  "where": "近",
+  "keywords": "湖雲山景"
+ },
+ {
+  "file": "omihachiman-03.jpg",
+  "date": "2026-10",
+  "title": "八幡山から見た水郷と田園",
+  "category": "町語",
+  "where": "近",
+  "keywords": "水郷田路"
+ },
+ {
+  "file": "omihachiman-04.jpg",
+  "date": "2026-10",
+  "title": "ガイドの樋口哲二さんと、瑞龍寺の前で",
+  "category": "語町",
+  "where": "近",
+  "keywords": "案寺山縁"
+ },
+ {
+  "file": "shizugatake-01.jpg",
+  "date": "2026-10",
+  "title": "大友支配人の一言から始まった",
+  "category": "語町",
+  "where": "賤",
+  "keywords": "縁言発宿"
+ },
+ {
+  "file": "shizugatake-02.jpg",
+  "date": "2026-10",
+  "title": "リフトの上から、眼下に琵琶湖",
+  "category": "町語",
+  "where": "賤",
+  "keywords": "昇湖空"
+ },
+ {
+  "file": "shizugatake-03.jpg",
+  "date": "2026-10",
+  "title": "賤ヶ岳山頂——琵琶湖を一望",
+  "category": "町",
+  "where": "賤",
+  "keywords": "湖頂景光"
+ },
+ {
+  "file": "shizugatake-04.jpg",
+  "date": "2026-10",
+  "title": "賤ヶ岳合戦図と協力金の木箱",
+  "category": "町語",
+  "where": "賤",
+  "keywords": "戦図箱史"
+ },
+ {
+  "file": "otobutai-01.jpg",
+  "date": "2026-10",
+  "title": "参道に並ぶパイプ椅子——どの席からも舞台が見える",
+  "category": "町語",
+  "where": "京",
+  "keywords": "舞席道音"
+ },
+ {
+  "file": "otobutai-02.jpg",
+  "date": "2026-10",
+  "title": "配ってくれたカイロ",
+  "category": "語町",
+  "where": "京",
+  "keywords": "温情袋"
+ },
+ {
+  "file": "otobutai-03.jpg",
+  "date": "2026-10",
+  "title": "瓢亭の弁当",
+  "category": "町",
+  "where": "京",
+  "keywords": "瓢弁食"
+ },
+ {
+  "file": "otobutai-04.jpg",
+  "date": "2026-10",
+  "title": "青く照らされたお堂と朧月",
+  "category": "町語",
+  "where": "京",
+  "keywords": "堂月青音"
+ },
+ {
+  "file": "nara-01.jpg",
+  "date": "2026-10",
+  "title": "奈良公園の鹿と、赤いレンタカー",
+  "category": "町語",
+  "where": "奈",
+  "keywords": "鹿車待"
+ },
+ {
+  "file": "nara-02.jpg",
+  "date": "2026-10",
+  "title": "元知事公舎のホテルの朝粥",
+  "category": "町",
+  "where": "奈",
+  "keywords": "粥朝膳"
+ },
+ {
+  "file": "nara-03.jpg",
+  "date": "2026-10",
+  "title": "批准書御認証の間",
+  "category": "町語",
+  "where": "奈",
+  "keywords": "認約史間"
+ },
+ {
+  "file": "nara-04.jpg",
+  "date": "2026-10",
+  "title": "国立博物館前の海外からの団体",
+  "category": "町市",
+  "where": "奈",
+  "keywords": "旅群博"
+ },
+ {
+  "file": "nara-05.jpg",
+  "date": "2026-10",
+  "title": "松伯美術館 上村松篁展",
+  "category": "町語",
+  "where": "奈",
+  "keywords": "画親子美"
+ },
+ {
+  "file": "nara-06.jpg",
+  "date": "2026-10",
+  "title": "車中で柿の葉寿司",
+  "category": "町",
+  "where": "奈",
+  "keywords": "柿寿車昼"
+ },
+ {
+  "file": "osaka-01.jpg",
+  "date": "2026-10",
+  "title": "大阪城の堀と櫓",
+  "category": "町",
+  "where": "阪",
+  "keywords": "城堀櫓"
+ },
+ {
+  "file": "osaka-02.jpg",
+  "date": "2026-10",
+  "title": "26階ラウンジの自動生ビールサーバー",
+  "category": "町",
+  "where": "阪",
+  "keywords": "麦泡高"
+ },
+ {
+  "file": "noma-dojo-monogatari.jpg",
+  "date": "2026-09",
+  "title": "『野間道場物語』原園光憲 著",
+  "category": "語",
+  "where": "東",
+  "keywords": "剣書床道"
+ },
+ {
+  "file": "recent_roses_july2026.jpg",
+  "date": "2026-07",
+  "title": "薔薇 2026年7月",
+  "category": "町語",
+  "where": "東",
+  "keywords": "薔花香夏"
+ },
+ {
+  "file": "paellas.jpg",
+  "date": "2026-06",
+  "title": "パエリア——薪で炊く市づくり",
+  "category": "市町",
+  "where": "東",
+  "keywords": "祭市薪米顔"
+ },
+ {
+  "file": "roses 20260529.png",
+  "date": "2026-05-29",
+  "title": "薔薇",
+  "category": "町",
+  "where": "東",
+  "keywords": "花春色薔"
+ },
+ {
+  "file": "Anthroslan202605.png",
+  "date": "2026-05",
+  "title": "Anthropic × ダンクソフト",
+  "category": "認語",
+  "where": "東",
+  "keywords": "AI認縁"
+ },
+ {
+  "file": "MYROSES.jpg",
+  "date": "2026-05",
+  "title": "我が家の薔薇",
+  "category": "町",
+  "where": "東",
+  "keywords": "花薔色香"
+ },
+ {
+  "file": "SHURI-JO OKINAWA2026.jpg",
+  "date": "2026",
+  "title": "首里城 沖縄 2026",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "城沖復歴"
+ },
+ {
+  "file": "KANDAFESTIVAL202505.jpg",
+  "date": "2025-05",
+  "title": "神田祭",
+  "category": "町市語",
+  "where": "東",
+  "keywords": "祭神市縁伝"
+ },
+ {
+  "file": "MT FUJI20240108.jpg",
+  "date": "2024-01-08",
+  "title": "富士山",
+  "category": "町",
+  "where": "富",
+  "keywords": "富山雪景"
+ },
+ {
+  "file": "DRAGON KENNNIJI-TEMPLE KYOTO 20240103.jpg",
+  "date": "2024-01-03",
+  "title": "建仁寺の龍 京都",
+  "category": "町語",
+  "where": "京",
+  "keywords": "龍寺京新"
+ },
+ {
+  "file": "MY ID OF IT HISTORY.jpg",
+  "date": "2024",
+  "title": "IT歴史の証明——1987 IT-Specialist から デジタル庁委員まで",
+  "category": "認語",
+  "where": "東",
+  "keywords": "証資歴認専"
+ },
+ {
+  "file": "NO RAIN-NO RAIBOWS 20231029.jpg",
+  "date": "2023-10-29",
+  "title": "No rain, No rainbows",
+  "category": "語",
+  "where": "東",
+  "keywords": "虹雨言"
+ },
+ {
+  "file": "INDIGO FRESH COLOURFUL 20221028.jpg",
+  "date": "2022-10-28",
+  "title": "藍 FRESH COLOURFUL",
+  "category": "町市",
+  "where": "東",
+  "keywords": "藍色鮮彩"
+ },
+ {
+  "file": "INDIGO FRESH COLOURFUL 20221028-2.jpg",
+  "date": "2022-10-28",
+  "title": "藍 FRESH COLOURFUL 2",
+  "category": "町市",
+  "where": "東",
+  "keywords": "藍色鮮彩"
+ },
+ {
+  "file": "INDIGO FARM OF MY OFFICE TERRACE 2022-06-10.jpg",
+  "date": "2022-06-10",
+  "title": "オフィステラスの藍農園",
+  "category": "町市",
+  "where": "東",
+  "keywords": "藍農育色"
+ },
+ {
+  "file": "No rain,-No rainbows OKINAWA 20211223.jpg",
+  "date": "2021-12-23",
+  "title": "No rain, No rainbows 沖縄",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "虹雨沖"
+ },
+ {
+  "file": "WITH YOYOMA 20211108.jpg",
+  "date": "2021-11-08",
+  "title": "ヨーヨー・マ 無伴奏チェロ組曲 全曲——沖縄アリーナ最前列",
+  "category": "語町",
+  "where": "沖",
+  "keywords": "楽演Bach弦縁"
+ },
+ {
+  "file": "Volunteers of TOKYO Olympic 20210904 MAKUHARI VENUE.jpg",
+  "date": "2021-09-04",
+  "title": "東京五輪ボランティア 幕張会場",
+  "category": "町市",
+  "where": "幕",
+  "keywords": "五志幕"
+ },
+ {
+  "file": "Volunteers of TOKYO Olympic 20210904 MAKUHARI VENUE CENTER 20210829.jpg",
+  "date": "2021-08-29",
+  "title": "東京五輪ボランティア 幕張センター",
+  "category": "町市",
+  "where": "幕",
+  "keywords": "五志幕仲"
+ },
+ {
+  "file": "Volunteers of TOKYO Olympic 20210904 MAKUHARI VENUE Press Room 2021-08-29.jpg",
+  "date": "2021-08-29",
+  "title": "東京五輪ボランティア 幕張プレスルーム",
+  "category": "町市",
+  "where": "幕",
+  "keywords": "五志幕報"
+ },
+ {
+  "file": "Perticipation TOKYO Olympic 20210814.jpg",
+  "date": "2021-08-14",
+  "title": "東京オリンピック参加",
+  "category": "町市",
+  "where": "東",
+  "keywords": "五祭参"
+ },
+ {
+  "file": "SUNSET TOYOSU 2021-08-05.jpg",
+  "date": "2021-08-05",
+  "title": "豊洲サンセット",
+  "category": "町",
+  "where": "東",
+  "keywords": "夕海光"
+ },
+ {
+  "file": "RAINBOWS above The Olympic Village 2021-07-27.jpg",
+  "date": "2021-07-27",
+  "title": "虹、オリンピックヴィレッジの上に",
+  "category": "町市",
+  "where": "東",
+  "keywords": "虹五祭空"
+ },
+ {
+  "file": "Good vibes attract good lives 2020-12-22.jpg",
+  "date": "2020-12-22",
+  "title": "笑う門には福来る——冬至のお飾り",
+  "category": "町語",
+  "where": "東",
+  "keywords": "福笑冬飾慣"
+ },
+ {
+  "file": "せーふぁーうたき（斎場御嶽 20201119.jpg",
+  "date": "2020-11-19",
+  "title": "斎場御嶽",
+  "category": "町語",
+  "where": "沖",
+  "keywords": "聖沖史祈"
+ },
+ {
+  "file": "MATUE LIGHTUP PARK 20191121.jpg",
+  "date": "2019-11-21",
+  "title": "松江ライトアップパーク",
+  "category": "町",
+  "where": "松",
+  "keywords": "光夜城水"
+ },
+ {
+  "file": "LONDON ATP FINAL 20191118.jpg",
+  "date": "2019-11-18",
+  "title": "ATPファイナル決勝——ロンドン、従兄弟の和食",
+  "category": "語町",
+  "where": "倫",
+  "keywords": "球決縁食旅"
+ },
+ {
+  "file": "The Emperor's Enthronement Ceremony 2019-10-23.jpg",
+  "date": "2019-10-23",
+  "title": "即位の礼 翌朝の日の出——分散する光",
+  "category": "町語",
+  "where": "東",
+  "keywords": "礼朝日光分"
+ },
+ {
+  "file": "IT AWARD 2019-06-08 TORANOMON-HALL (FROM MITI).jpg",
+  "date": "2019-06-08",
+  "title": "IT表彰 虎ノ門ホール（経産省）",
+  "category": "認市語",
+  "where": "東",
+  "keywords": "賞認政技"
+ },
+ {
+  "file": "BIG RAINBOW TOYOSU 2019-3-16.png",
+  "date": "2019-03-16",
+  "title": "豊洲の大きな虹",
+  "category": "町",
+  "where": "東",
+  "keywords": "虹空海光"
+ },
+ {
+  "file": "Rising power 2018-11-1.jpg",
+  "date": "2018-11-01",
+  "title": "富士山の気——雲を二分する力",
+  "category": "町語",
+  "where": "富",
+  "keywords": "富気雲力霊"
+ },
+ {
+  "file": "NASUKOGEN KAIKO BRIDGE 2018-10-07.jpg",
+  "date": "2018-10-07",
+  "title": "那須高原 回顧の吊橋",
+  "category": "町",
+  "where": "那",
+  "keywords": "橋秋谷景"
+ },
+ {
+  "file": "HALO 2018-06-30.jpg",
+  "date": "2018-06-30",
+  "title": "日暈——太陽の周りの虹の輪",
+  "category": "町",
+  "where": "東",
+  "keywords": "日暈虹光天"
+ },
+ {
+  "file": "DIGITAL RE-Creation 2018-06-19.jpg",
+  "date": "2018-06-19",
+  "title": "DIGITAL RE-Creation——場所と時間を超えた働き方",
+  "category": "市語",
+  "where": "東",
+  "keywords": "働創螺SDG豊"
+ },
+ {
+  "file": "CARP STREAMERS 2018-04-30.jpg",
+  "date": "2018-04-30",
+  "title": "鯉のぼり",
+  "category": "町",
+  "where": "東",
+  "keywords": "鯉空風祝"
+ },
+ {
+  "file": "ATAMI PLUM GARDEN 2018-03-02.png",
+  "date": "2018-03-02",
+  "title": "熱海梅園",
+  "category": "町",
+  "where": "熱",
+  "keywords": "梅春花香"
+ },
+ {
+  "file": "TOKYO LIFE WORK BALANCE AWARD CEREMONY WITH TOKYO GOVERNER.jpg",
+  "date": "2018-02-01",
+  "title": "東京ライフワークバランス表彰式——小池都知事と",
+  "category": "市町語",
+  "where": "東",
+  "keywords": "働均賞政縁"
+ },
+ {
+  "file": "paellas2014.jpg",
+  "date": "2017-04-08",
+  "title": "日本パエリア協会のパエリアたち",
+  "category": "市町",
+  "where": "東",
+  "keywords": "米鍋祭"
+ },
+ {
+  "file": "200206 WC2002 Final YOKOHAMA.jpg",
+  "date": "2002-06",
+  "title": "2002 W杯決勝 横浜——富士山",
+  "category": "語町",
+  "where": "横",
+  "keywords": "杯決富山史"
+ },
+ {
+  "file": "father-noma-dojo.jpg",
+  "date": "1984-10-13",
+  "title": "野間道場の父・星野操一",
+  "category": "語町",
+  "where": "東",
+  "keywords": "剣父床道継"
+ }
 ]

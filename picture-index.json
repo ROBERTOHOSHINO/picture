@@ -5,7 +5,8 @@
   "title": "ブラインド越しの陽——水面に光の道",
   "category": "町語",
   "where": "東",
-  "keywords": "陽窓水光"
+  "keywords": "陽窓水光",
+  "note": "itchy-authentication"
  },
  {
   "file": "okinawa-46.jpg",
@@ -323,6 +324,24 @@
   "where": "東",
   "keywords": "発旅鞄",
   "note": "html-notes-toward-the-sea"
+ },
+ {
+  "file": "nihonbashi-01.jpg",
+  "date": "2026-11-13",
+  "title": "日本橋三越の屋上庭園——紅葉と青空",
+  "category": "町語",
+  "where": "東",
+  "keywords": "庭紅空街",
+  "note": "html-notes-the-line-i-didnt-walk"
+ },
+ {
+  "file": "nihonbashi-02.jpg",
+  "date": "2026-11-13",
+  "title": "『組織のメタファー』——帆船とトランペットが表紙に",
+  "category": "語",
+  "where": "東",
+  "keywords": "書喩船師",
+  "note": "html-notes-the-line-i-didnt-walk"
  },
  {
   "file": "koto-01.jpg",

@@ -155,6 +155,13 @@
     position: absolute; bottom: 1.5rem; left: 0; right: 0; text-align: center;
     color: #fff; font-size: 17px; padding: 0 2rem;
   }
+  .lightbox-cap a {
+    display: inline-block; margin-top: .5rem; color: #fff; font-size: 14px;
+    letter-spacing: .06em; text-decoration: none; padding: .35rem 1rem;
+    border: 1px solid rgba(255,255,255,.55); border-radius: 16px; cursor: pointer;
+  }
+  .lightbox-cap a:hover { background: rgba(255,255,255,.15); }
+  .pic-note { font-size: 12px; color: var(--語); letter-spacing: .04em; }
 
   footer {
     padding: 2rem; text-align: center; font-size: 14px; color: var(--muted);
@@ -228,18 +235,19 @@ function render() {
 
   document.getElementById('count').textContent = filtered.length + ' 枚';
 
-  gallery.innerHTML = filtered.map(p => {
+  shown = filtered;
+  gallery.innerHTML = filtered.map((p, i) => {
     const cats = (p.category || '').split('');
     const dots = cats.map(c => `<div class="cat-dot ${CAT_COLORS[c] || ''}" title="${c}">${c}</div>`).join('');
     const where = p.where ? `<span class="pic-where">${p.where}</span>` : '';
     const kw = p.keywords ? `<div class="pic-kw">${p.keywords.split('').join(' ')}</div>` : '';
     const encFile = encodeURIComponent(p.file);
-    return `<div class="pic" onclick="openLightbox('${encFile}','${(p.title||'').replace(/'/g,"\\'")}')">
+    return `<div class="pic" onclick="openLightbox(${i})">
       <img data-src="./${encFile}" alt="${p.title||''}" class="lazy-img">
       <div class="pic-body">
         <div class="pic-cats">${dots}</div>
         <div class="pic-title">${p.title || ''}</div>
-        <div class="pic-meta">${where}<span>${p.date || ''}</span></div>
+        <div class="pic-meta">${where}<span>${p.date || ''}</span>${p.note ? '<span class="pic-note">コラムあり</span>' : ''}</div>
         ${kw}
       </div>
     </div>`;
@@ -267,9 +275,20 @@ function observeImages() {
   document.querySelectorAll('img.lazy-img[data-src]').forEach(img => imgObserver.observe(img));
 }
 
-function openLightbox(encFile, title) {
-  document.getElementById('lightbox-img').src = './' + encFile;
-  document.getElementById('lightbox-cap').textContent = title;
+let shown = [];
+function openLightbox(i) {
+  const p = shown[i]; if (!p) return;
+  document.getElementById('lightbox-img').src = './' + encodeURIComponent(p.file);
+  const cap = document.getElementById('lightbox-cap');
+  cap.textContent = p.title || '';
+  if (p.note) {
+    const a = document.createElement('a');
+    a.href = 'https://notes.digiterior.net/' + p.note;
+    a.textContent = 'この写真のコラムを読む →';
+    a.addEventListener('click', e => e.stopPropagation());
+    cap.appendChild(document.createElement('br'));
+    cap.appendChild(a);
+  }
   document.getElementById('lightbox').classList.add('open');
 }
 function closeLightbox() {

@@ -13,7 +13,8 @@
   "title": "海の方を指さして案内してくれるYさん",
   "category": "語市",
   "where": "沖",
-  "keywords": "案海縁"
+  "keywords": "案海縁",
+  "note": "html-notes-uza-terrace"
  },
  {
   "file": "okinawa-47.jpg",
@@ -21,7 +22,8 @@
   "title": "ジ・ウザテラスのメインプール",
   "category": "町",
   "where": "沖",
-  "keywords": "泳椰海"
+  "keywords": "泳椰海",
+  "note": "html-notes-okinawa"
  },
  {
   "file": "okinawa-48.jpg",
@@ -29,7 +31,8 @@
   "title": "大きな木の下のプライベートプール",
   "category": "町",
   "where": "沖",
-  "keywords": "樹泳静"
+  "keywords": "樹泳静",
+  "note": "html-notes-uza-terrace"
  },
  {
   "file": "okinawa-49.jpg",
@@ -37,7 +40,8 @@
   "title": "赤瓦のヴィラの前で",
   "category": "語町",
   "where": "沖",
-  "keywords": "瓦泳二"
+  "keywords": "瓦泳二",
+  "note": "html-notes-uza-terrace"
  },
  {
   "file": "okinawa-50.jpg",
@@ -45,7 +49,8 @@
   "title": "部瀬名岬から見た最後の夜の月",
   "category": "語町",
   "where": "沖",
-  "keywords": "月海夜"
+  "keywords": "月海夜",
+  "note": "html-notes-uza-terrace"
  },
  {
   "file": "okinawa-51.jpg",
@@ -53,7 +58,8 @@
   "title": "毎晩届くカード——月齢15.8",
   "category": "語",
   "where": "沖",
-  "keywords": "月暦札"
+  "keywords": "月暦札",
+  "note": "html-notes-uza-terrace"
  },
  {
   "file": "okinawa-39.jpg",
@@ -61,7 +67,8 @@
   "title": "昨日の蝶が、今日は手の中に",
   "category": "語町",
   "where": "沖",
-  "keywords": "蝶手縁"
+  "keywords": "蝶手縁",
+  "note": "html-notes-okinawa"
  },
  {
   "file": "okinawa-40.jpg",
@@ -69,7 +76,8 @@
   "title": "イチグスクモード pop up「鼻を添える」",
   "category": "市町",
   "where": "沖",
-  "keywords": "蝶花市"
+  "keywords": "蝶花市",
+  "note": "html-notes-day-after"
  },
  {
   "file": "okinawa-41.jpg",
@@ -93,7 +101,8 @@
   "title": "百名伽藍の昼",
   "category": "語町",
   "where": "沖",
-  "keywords": "膳縁昼"
+  "keywords": "膳縁昼",
+  "note": "html-notes-day-after"
  },
  {
   "file": "okinawa-44.jpg",
@@ -101,7 +110,8 @@
   "title": "百名伽藍の竹かごの膳",
   "category": "町",
   "where": "沖",
-  "keywords": "膳竹海"
+  "keywords": "膳竹海",
+  "note": "html-notes-day-after"
  },
  {
   "file": "okinawa-45.jpg",
@@ -109,7 +119,8 @@
   "title": "斎場御嶽 工事のご案内",
   "category": "町語",
   "where": "沖",
-  "keywords": "聖閉工"
+  "keywords": "聖閉工",
+  "note": "html-notes-day-after"
  },
  {
   "file": "okinawa-18.jpg",
@@ -125,7 +136,8 @@
   "title": "妻の読みで選んだ、反対側の広い駐車場",
   "category": "語",
   "where": "沖",
-  "keywords": "車読広"
+  "keywords": "車読広",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-20.jpg",
@@ -149,7 +161,8 @@
   "title": "3種がけのカレー",
   "category": "町",
   "where": "沖",
-  "keywords": "咖彩混"
+  "keywords": "咖彩混",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-23.jpg",
@@ -157,7 +170,8 @@
   "title": "チャンプルーのように全部混ぜたあと",
   "category": "町語",
   "where": "沖",
-  "keywords": "混咖和"
+  "keywords": "混咖和",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-24.jpg",
@@ -173,7 +187,8 @@
   "title": "空に反り返る首里城の城壁",
   "category": "町語",
   "where": "沖",
-  "keywords": "城壁波空"
+  "keywords": "城壁波空",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-26.jpg",
@@ -181,7 +196,8 @@
   "title": "城壁沿いの下り道、遠くに那覇の海",
   "category": "町",
   "where": "沖",
-  "keywords": "城道海"
+  "keywords": "城道海",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-27.jpg",
@@ -189,7 +205,8 @@
   "title": "13時27分、入場を待つ列",
   "category": "語町",
   "where": "沖",
-  "keywords": "時列待"
+  "keywords": "時列待",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-28.jpg",
@@ -197,7 +214,8 @@
   "title": "古い石の基壇の向こうに、よみがえった正殿",
   "category": "町語",
   "where": "沖",
-  "keywords": "城殿復石"
+  "keywords": "城殿復石",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-29.jpg",
@@ -205,7 +223,8 @@
   "title": "正殿の屋根の龍頭",
   "category": "町",
   "where": "沖",
-  "keywords": "龍瓦城"
+  "keywords": "龍瓦城",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-30.jpg",
@@ -213,7 +232,8 @@
   "title": "朱の柱の陰の消火器",
   "category": "語",
   "where": "沖",
-  "keywords": "朱守柱"
+  "keywords": "朱守柱",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-31.jpg",
@@ -221,7 +241,8 @@
   "title": "中山世土の扁額と玉座",
   "category": "町語",
   "where": "沖",
-  "keywords": "龍座額城"
+  "keywords": "龍座額城",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-32.jpg",
@@ -229,7 +250,8 @@
   "title": "城壁の上から、正殿越しに那覇の海",
   "category": "町",
   "where": "沖",
-  "keywords": "城海街"
+  "keywords": "城海街",
+  "note": "html-notes-okinawa"
  },
  {
   "file": "okinawa-33.jpg",
@@ -237,7 +259,8 @@
   "title": "声をかけてくれたスタッフさんと",
   "category": "語町",
   "where": "沖",
-  "keywords": "縁声桃"
+  "keywords": "縁声桃",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-34.jpg",
@@ -245,7 +268,8 @@
   "title": "金色に光るオオゴマダラの蛹",
   "category": "町語",
   "where": "沖",
-  "keywords": "蛹金蝶"
+  "keywords": "蛹金蝶",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-35.jpg",
@@ -253,7 +277,8 @@
   "title": "首里の住宅街のオオゴマダラ",
   "category": "町",
   "where": "沖",
-  "keywords": "蝶花白"
+  "keywords": "蝶花白",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-36.jpg",
@@ -261,7 +286,8 @@
   "title": "継世門——世を継ぐ門",
   "category": "町語",
   "where": "沖",
-  "keywords": "門継城世"
+  "keywords": "門継城世",
+  "note": "html-notes-okinawa"
  },
  {
   "file": "okinawa-37.jpg",
@@ -277,7 +303,8 @@
   "title": "正殿前で重なった二頭のオオゴマダラ",
   "category": "語町",
   "where": "沖",
-  "keywords": "蝶心朱"
+  "keywords": "蝶心朱",
+  "note": "html-notes-keisei-gate"
  },
  {
   "file": "okinawa-00.jpg",
@@ -285,7 +312,8 @@
   "title": "出発の朝、豊洲の夜明け（撮影：妻）",
   "category": "語町",
   "where": "東",
-  "keywords": "暁窓発"
+  "keywords": "暁窓発",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "okinawa-00b.jpg",
@@ -293,7 +321,8 @@
   "title": "出発の朝、豊洲のバス乗り場——旅するRe-Creatorは、ここから",
   "category": "語町",
   "where": "東",
-  "keywords": "発旅鞄"
+  "keywords": "発旅鞄",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "koto-01.jpg",
@@ -301,7 +330,8 @@
   "title": "中川船番所資料館——観覧券は広重の「中川口」",
   "category": "町語",
   "where": "東",
-  "keywords": "番川券広"
+  "keywords": "番川券広",
+  "note": "html-notes-nakagawa-bansho"
  },
  {
   "file": "koto-02.jpg",
@@ -309,7 +339,8 @@
   "title": "再現された中川番所",
   "category": "町語",
   "where": "東",
-  "keywords": "番改江荷"
+  "keywords": "番改江荷",
+  "note": "html-notes-nakagawa-bansho"
  },
  {
   "file": "koto-03.jpg",
@@ -317,7 +348,8 @@
   "title": "中川の岸のアオサギ",
   "category": "町",
   "where": "東",
-  "keywords": "鷺川水岸"
+  "keywords": "鷺川水岸",
+  "note": "html-notes-nakagawa-bansho"
  },
  {
   "file": "koto-04.jpg",
@@ -325,7 +357,8 @@
   "title": "清澄庭園——岩崎弥太郎が集めた石",
   "category": "町語",
   "where": "東",
-  "keywords": "庭石松塔"
+  "keywords": "庭石松塔",
+  "note": "html-notes-nakagawa-bansho"
  },
  {
   "file": "okinawa-01.jpg",
@@ -333,7 +366,8 @@
   "title": "ヌチガフウのスバ定食",
   "category": "町",
   "where": "沖",
-  "keywords": "蕎膳沖"
+  "keywords": "蕎膳沖",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "okinawa-02.jpg",
@@ -341,7 +375,8 @@
   "title": "赤いハイビスカスしょうゆ",
   "category": "町",
   "where": "沖",
-  "keywords": "赤醤花"
+  "keywords": "赤醤花",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "okinawa-03.jpg",
@@ -349,7 +384,8 @@
   "title": "万座毛の石碑——由来は四言語で",
   "category": "町語",
   "where": "沖",
-  "keywords": "碑言座"
+  "keywords": "碑言座",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "okinawa-04.jpg",
@@ -357,7 +393,8 @@
   "title": "万座毛、象の鼻の岩と波",
   "category": "町",
   "where": "沖",
-  "keywords": "崖波象海"
+  "keywords": "崖波象海",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "okinawa-05.jpg",
@@ -365,7 +402,8 @@
   "title": "sunny kitchen のパンケーキ",
   "category": "町",
   "where": "沖",
-  "keywords": "甘朝鈴"
+  "keywords": "甘朝鈴",
+  "note": "html-notes-toward-the-sea"
  },
  {
   "file": "okinawa-06.jpg",
@@ -381,7 +419,8 @@
   "title": "キャベツの葉のような蝶",
   "category": "語町",
   "where": "沖",
-  "keywords": "蝶緑色"
+  "keywords": "蝶緑色",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-08.jpg",
@@ -389,7 +428,8 @@
   "title": "カラフルに光るバッタ",
   "category": "語町",
   "where": "沖",
-  "keywords": "虫緑光"
+  "keywords": "虫緑光",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-09.jpg",
@@ -397,7 +437,8 @@
   "title": "中庭のガーデンウェディング",
   "category": "町語",
   "where": "沖",
-  "keywords": "婚庭祝"
+  "keywords": "婚庭祝",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-10.jpg",
@@ -405,7 +446,8 @@
   "title": "テラスクラブ アット ブセナのプールサイド",
   "category": "町",
   "where": "沖",
-  "keywords": "泳椰空"
+  "keywords": "泳椰空",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-11.jpg",
@@ -413,7 +455,8 @@
   "title": "ロビーでの偶然の再会",
   "category": "語町",
   "where": "沖",
-  "keywords": "逢偶縁"
+  "keywords": "逢偶縁",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-12.jpg",
@@ -421,7 +464,8 @@
   "title": "クリスマスツリーの前で記念の一枚",
   "category": "語町",
   "where": "沖",
-  "keywords": "逢樹縁"
+  "keywords": "逢樹縁",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-13.jpg",
@@ -429,7 +473,8 @@
   "title": "立ち話のつもりが30分に",
   "category": "語町",
   "where": "沖",
-  "keywords": "話逢縁"
+  "keywords": "話逢縁",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-14.jpg",
@@ -437,7 +482,8 @@
   "title": "洗濯機の「End」が、次のStartに",
   "category": "語",
   "where": "沖",
-  "keywords": "終始機"
+  "keywords": "終始機",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-15.jpg",
@@ -445,7 +491,8 @@
   "title": "ハイビスカスのブレンド茶「Beauty」",
   "category": "町",
   "where": "沖",
-  "keywords": "茶花美"
+  "keywords": "茶花美",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-16.jpg",
@@ -453,7 +500,8 @@
   "title": "部屋から見えた花火——夜の額縁",
   "category": "語町",
   "where": "沖",
-  "keywords": "火夜窓"
+  "keywords": "火夜窓",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "okinawa-17.jpg",
@@ -461,7 +509,8 @@
   "title": "新しくなったレンタルラケットとボール",
   "category": "町",
   "where": "沖",
-  "keywords": "球拍新"
+  "keywords": "球拍新",
+  "note": "html-notes-end-is-start2"
  },
  {
   "file": "tennis-01.jpg",
@@ -469,7 +518,8 @@
   "title": "強風に逆光——最終戦のコート",
   "category": "語町",
   "where": "戸",
-  "keywords": "球風光"
+  "keywords": "球風光",
+  "note": "html-notes-one-point"
  },
  {
   "file": "tennis-02.jpg",
@@ -477,7 +527,8 @@
   "title": "蛍光イエローのネックウォーマー",
   "category": "語町",
   "where": "戸",
-  "keywords": "球黄首"
+  "keywords": "球黄首",
+  "note": "html-notes-one-point"
  },
  {
   "file": "rainbow-toyosu-20261013.jpg",
@@ -485,7 +536,8 @@
   "title": "途切れない虹——豊洲、自宅の窓から",
   "category": "町語",
   "where": "東",
-  "keywords": "虹雨窓夕"
+  "keywords": "虹雨窓夕",
+  "note": "html-notes-rainbow-toyosu"
  },
  {
   "file": "izuu-01.jpg",
@@ -493,7 +545,8 @@
   "title": "いづうの鯖寿司——昼は車の中で",
   "category": "町",
   "where": "京",
-  "keywords": "鯖寿車昼"
+  "keywords": "鯖寿車昼",
+  "note": "html-notes-lacollina"
  },
  {
   "file": "lacollina-01.jpg",
@@ -501,7 +554,8 @@
   "title": "雨のラ コリーナ近江八幡——草屋根の本館",
   "category": "町市",
   "where": "近",
-  "keywords": "草屋雨菓"
+  "keywords": "草屋雨菓",
+  "note": "html-notes-lacollina"
  },
  {
   "file": "lacollina-02.jpg",
@@ -509,7 +563,8 @@
   "title": "ガラス越しのバウムクーヘン工房",
   "category": "市町",
   "where": "近",
-  "keywords": "工硝焼人"
+  "keywords": "工硝焼人",
+  "note": "html-notes-lacollina"
  },
  {
   "file": "lacollina-03.jpg",
@@ -517,7 +572,8 @@
   "title": "壁一面の和菓子の木型",
   "category": "町語",
   "where": "近",
-  "keywords": "型木菓憶"
+  "keywords": "型木菓憶",
+  "note": "html-notes-lacollina"
  },
  {
   "file": "lacollina-04.jpg",
@@ -525,7 +581,8 @@
   "title": "焼きたてのバウムクーヘンと紅茶",
   "category": "町",
   "where": "近",
-  "keywords": "焼菓茶"
+  "keywords": "焼菓茶",
+  "note": "html-notes-lacollina"
  },
  {
   "file": "omihachiman-01.jpg",
@@ -533,7 +590,8 @@
   "title": "八幡山ロープウェー——「今、出ます」",
   "category": "語町",
   "where": "近",
-  "keywords": "索山乗今"
+  "keywords": "索山乗今",
+  "note": "html-notes-sunday-at-one"
  },
  {
   "file": "omihachiman-02.jpg",
@@ -541,7 +599,8 @@
   "title": "雲が切れて、琵琶湖",
   "category": "町",
   "where": "近",
-  "keywords": "湖雲山景"
+  "keywords": "湖雲山景",
+  "note": "html-notes-sunday-at-one"
  },
  {
   "file": "omihachiman-03.jpg",
@@ -549,7 +608,8 @@
   "title": "八幡山から見た水郷と田園",
   "category": "町語",
   "where": "近",
-  "keywords": "水郷田路"
+  "keywords": "水郷田路",
+  "note": "html-notes-sunday-at-one"
  },
  {
   "file": "omihachiman-04.jpg",
@@ -557,7 +617,8 @@
   "title": "ガイドの樋口哲二さんと、瑞龍寺の前で",
   "category": "語町",
   "where": "近",
-  "keywords": "案寺山縁"
+  "keywords": "案寺山縁",
+  "note": "html-notes-sunday-at-one"
  },
  {
   "file": "shizugatake-01.jpg",
@@ -565,7 +626,8 @@
   "title": "大友支配人の一言から始まった",
   "category": "語町",
   "where": "賤",
-  "keywords": "縁言発宿"
+  "keywords": "縁言発宿",
+  "note": "html-notes-back-door"
  },
  {
   "file": "shizugatake-02.jpg",
@@ -573,7 +635,8 @@
   "title": "リフトの上から、眼下に琵琶湖",
   "category": "町語",
   "where": "賤",
-  "keywords": "昇湖空"
+  "keywords": "昇湖空",
+  "note": "html-notes-back-door"
  },
  {
   "file": "shizugatake-03.jpg",
@@ -581,7 +644,8 @@
   "title": "賤ヶ岳山頂——琵琶湖を一望",
   "category": "町",
   "where": "賤",
-  "keywords": "湖頂景光"
+  "keywords": "湖頂景光",
+  "note": "html-notes-back-door"
  },
  {
   "file": "shizugatake-04.jpg",
@@ -589,7 +653,8 @@
   "title": "賤ヶ岳合戦図と協力金の木箱",
   "category": "町語",
   "where": "賤",
-  "keywords": "戦図箱史"
+  "keywords": "戦図箱史",
+  "note": "html-notes-back-door"
  },
  {
   "file": "otobutai-01.jpg",
@@ -597,7 +662,8 @@
   "title": "参道に並ぶパイプ椅子——どの席からも舞台が見える",
   "category": "町語",
   "where": "京",
-  "keywords": "舞席道音"
+  "keywords": "舞席道音",
+  "note": "html-notes-otobutai"
  },
  {
   "file": "otobutai-02.jpg",
@@ -605,7 +671,8 @@
   "title": "配ってくれたカイロ",
   "category": "語町",
   "where": "京",
-  "keywords": "温情袋"
+  "keywords": "温情袋",
+  "note": "html-notes-otobutai"
  },
  {
   "file": "otobutai-03.jpg",
@@ -613,7 +680,8 @@
   "title": "瓢亭の弁当",
   "category": "町",
   "where": "京",
-  "keywords": "瓢弁食"
+  "keywords": "瓢弁食",
+  "note": "html-notes-otobutai"
  },
  {
   "file": "otobutai-04.jpg",
@@ -621,7 +689,8 @@
   "title": "青く照らされたお堂と朧月",
   "category": "町語",
   "where": "京",
-  "keywords": "堂月青音"
+  "keywords": "堂月青音",
+  "note": "html-notes-otobutai"
  },
  {
   "file": "nara-01.jpg",
@@ -629,7 +698,8 @@
   "title": "奈良公園の鹿と、赤いレンタカー",
   "category": "町語",
   "where": "奈",
-  "keywords": "鹿車待"
+  "keywords": "鹿車待",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "nara-02.jpg",
@@ -637,7 +707,8 @@
   "title": "元知事公舎のホテルの朝粥",
   "category": "町",
   "where": "奈",
-  "keywords": "粥朝膳"
+  "keywords": "粥朝膳",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "nara-03.jpg",
@@ -645,7 +716,8 @@
   "title": "批准書御認証の間",
   "category": "町語",
   "where": "奈",
-  "keywords": "認約史間"
+  "keywords": "認約史間",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "nara-04.jpg",
@@ -653,7 +725,8 @@
   "title": "国立博物館前の海外からの団体",
   "category": "町市",
   "where": "奈",
-  "keywords": "旅群博"
+  "keywords": "旅群博",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "nara-05.jpg",
@@ -661,7 +734,8 @@
   "title": "松伯美術館 上村松篁展",
   "category": "町語",
   "where": "奈",
-  "keywords": "画親子美"
+  "keywords": "画親子美",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "nara-06.jpg",
@@ -669,7 +743,8 @@
   "title": "車中で柿の葉寿司",
   "category": "町",
   "where": "奈",
-  "keywords": "柿寿車昼"
+  "keywords": "柿寿車昼",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "osaka-01.jpg",
@@ -677,7 +752,8 @@
   "title": "大阪城の堀と櫓",
   "category": "町",
   "where": "阪",
-  "keywords": "城堀櫓"
+  "keywords": "城堀櫓",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "osaka-02.jpg",
@@ -685,7 +761,8 @@
   "title": "26階ラウンジの自動生ビールサーバー",
   "category": "町",
   "where": "阪",
-  "keywords": "麦泡高"
+  "keywords": "麦泡高",
+  "note": "html-notes-home-a-day-early"
  },
  {
   "file": "noma-dojo-monogatari.jpg",
@@ -693,7 +770,8 @@
   "title": "『野間道場物語』原園光憲 著",
   "category": "語",
   "where": "東",
-  "keywords": "剣書床道"
+  "keywords": "剣書床道",
+  "note": "html-notes-father-soichi"
  },
  {
   "file": "recent_roses_july2026.jpg",
@@ -717,7 +795,8 @@
   "title": "薔薇",
   "category": "町",
   "where": "東",
-  "keywords": "花春色薔"
+  "keywords": "花春色薔",
+  "note": "html-notes-authentication"
  },
  {
   "file": "Anthroslan202605.png",
@@ -1005,6 +1084,7 @@
   "title": "野間道場の父・星野操一",
   "category": "語町",
   "where": "東",
-  "keywords": "剣父床道継"
+  "keywords": "剣父床道継",
+  "note": "html-notes-father-soichi"
  }
 ]

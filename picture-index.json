@@ -15,7 +15,8 @@
   "category": "語市",
   "where": "沖",
   "keywords": "案海縁",
-  "note": "html-notes-uza-terrace"
+  "note": "html-notes-uza-terrace",
+  "series": "旅"
  },
  {
   "file": "okinawa-47.jpg",
@@ -24,7 +25,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "泳椰海",
-  "note": "html-notes-okinawa"
+  "note": "html-notes-okinawa",
+  "series": "旅"
  },
  {
   "file": "okinawa-48.jpg",
@@ -33,7 +35,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "樹泳静",
-  "note": "html-notes-uza-terrace"
+  "note": "html-notes-uza-terrace",
+  "series": "旅"
  },
  {
   "file": "okinawa-49.jpg",
@@ -42,7 +45,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "瓦泳二",
-  "note": "html-notes-uza-terrace"
+  "note": "html-notes-uza-terrace",
+  "series": "旅"
  },
  {
   "file": "okinawa-50.jpg",
@@ -51,7 +55,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "月海夜",
-  "note": "html-notes-uza-terrace"
+  "note": "html-notes-uza-terrace",
+  "series": "旅"
  },
  {
   "file": "okinawa-51.jpg",
@@ -60,7 +65,8 @@
   "category": "語",
   "where": "沖",
   "keywords": "月暦札",
-  "note": "html-notes-uza-terrace"
+  "note": "html-notes-uza-terrace",
+  "series": "旅"
  },
  {
   "file": "okinawa-39.jpg",
@@ -69,7 +75,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "蝶手縁",
-  "note": "html-notes-okinawa"
+  "note": "html-notes-okinawa",
+  "series": "旅"
  },
  {
   "file": "okinawa-40.jpg",
@@ -78,7 +85,8 @@
   "category": "市町",
   "where": "沖",
   "keywords": "蝶花市",
-  "note": "html-notes-day-after"
+  "note": "html-notes-day-after",
+  "series": "旅"
  },
  {
   "file": "okinawa-41.jpg",
@@ -103,7 +111,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "膳縁昼",
-  "note": "html-notes-day-after"
+  "note": "html-notes-day-after",
+  "series": "旅"
  },
  {
   "file": "okinawa-44.jpg",
@@ -112,7 +121,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "膳竹海",
-  "note": "html-notes-day-after"
+  "note": "html-notes-day-after",
+  "series": "旅"
  },
  {
   "file": "okinawa-45.jpg",
@@ -121,7 +131,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "聖閉工",
-  "note": "html-notes-day-after"
+  "note": "html-notes-day-after",
+  "series": "旅"
  },
  {
   "file": "okinawa-18.jpg",
@@ -138,7 +149,8 @@
   "category": "語",
   "where": "沖",
   "keywords": "車読広",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-20.jpg",
@@ -163,7 +175,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "咖彩混",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-23.jpg",
@@ -172,7 +185,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "混咖和",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-24.jpg",
@@ -189,7 +203,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "城壁波空",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-26.jpg",
@@ -198,7 +213,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "城道海",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-27.jpg",
@@ -207,7 +223,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "時列待",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-28.jpg",
@@ -216,7 +233,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "城殿復石",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-29.jpg",
@@ -225,7 +243,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "龍瓦城",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-30.jpg",
@@ -234,7 +253,8 @@
   "category": "語",
   "where": "沖",
   "keywords": "朱守柱",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-31.jpg",
@@ -243,7 +263,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "龍座額城",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-32.jpg",
@@ -252,7 +273,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "城海街",
-  "note": "html-notes-okinawa"
+  "note": "html-notes-okinawa",
+  "series": "旅"
  },
  {
   "file": "okinawa-33.jpg",
@@ -261,7 +283,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "縁声桃",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-34.jpg",
@@ -270,7 +293,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "蛹金蝶",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-35.jpg",
@@ -279,7 +303,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "蝶花白",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-36.jpg",
@@ -288,7 +313,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "門継城世",
-  "note": "html-notes-okinawa"
+  "note": "html-notes-okinawa",
+  "series": "旅"
  },
  {
   "file": "okinawa-37.jpg",
@@ -305,7 +331,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "蝶心朱",
-  "note": "html-notes-keisei-gate"
+  "note": "html-notes-keisei-gate",
+  "series": "旅"
  },
  {
   "file": "okinawa-00.jpg",
@@ -314,7 +341,8 @@
   "category": "語町",
   "where": "東",
   "keywords": "暁窓発",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "okinawa-00b.jpg",
@@ -323,7 +351,8 @@
   "category": "語町",
   "where": "東",
   "keywords": "発旅鞄",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "nihonbashi-01.jpg",
@@ -350,7 +379,8 @@
   "category": "町語",
   "where": "東",
   "keywords": "番川券広",
-  "note": "html-notes-nakagawa-bansho"
+  "note": "html-notes-nakagawa-bansho",
+  "series": "旅"
  },
  {
   "file": "koto-02.jpg",
@@ -359,7 +389,8 @@
   "category": "町語",
   "where": "東",
   "keywords": "番改江荷",
-  "note": "html-notes-nakagawa-bansho"
+  "note": "html-notes-nakagawa-bansho",
+  "series": "旅"
  },
  {
   "file": "koto-03.jpg",
@@ -368,7 +399,8 @@
   "category": "町",
   "where": "東",
   "keywords": "鷺川水岸",
-  "note": "html-notes-nakagawa-bansho"
+  "note": "html-notes-nakagawa-bansho",
+  "series": "旅"
  },
  {
   "file": "koto-04.jpg",
@@ -377,7 +409,8 @@
   "category": "町語",
   "where": "東",
   "keywords": "庭石松塔",
-  "note": "html-notes-nakagawa-bansho"
+  "note": "html-notes-nakagawa-bansho",
+  "series": "旅"
  },
  {
   "file": "okinawa-01.jpg",
@@ -386,7 +419,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "蕎膳沖",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "okinawa-02.jpg",
@@ -395,7 +429,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "赤醤花",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "okinawa-03.jpg",
@@ -404,7 +439,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "碑言座",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "okinawa-04.jpg",
@@ -413,7 +449,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "崖波象海",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "okinawa-05.jpg",
@@ -422,7 +459,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "甘朝鈴",
-  "note": "html-notes-toward-the-sea"
+  "note": "html-notes-toward-the-sea",
+  "series": "旅"
  },
  {
   "file": "okinawa-06.jpg",
@@ -439,7 +477,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "蝶緑色",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-08.jpg",
@@ -448,7 +487,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "虫緑光",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-09.jpg",
@@ -457,7 +497,8 @@
   "category": "町語",
   "where": "沖",
   "keywords": "婚庭祝",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-10.jpg",
@@ -466,7 +507,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "泳椰空",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-11.jpg",
@@ -475,7 +517,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "逢偶縁",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-12.jpg",
@@ -484,7 +527,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "逢樹縁",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-13.jpg",
@@ -493,7 +537,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "話逢縁",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-14.jpg",
@@ -502,7 +547,8 @@
   "category": "語",
   "where": "沖",
   "keywords": "終始機",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-15.jpg",
@@ -511,7 +557,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "茶花美",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-16.jpg",
@@ -520,7 +567,8 @@
   "category": "語町",
   "where": "沖",
   "keywords": "火夜窓",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "okinawa-17.jpg",
@@ -529,7 +577,8 @@
   "category": "町",
   "where": "沖",
   "keywords": "球拍新",
-  "note": "html-notes-end-is-start2"
+  "note": "html-notes-end-is-start2",
+  "series": "旅"
  },
  {
   "file": "tennis-01.jpg",
@@ -538,7 +587,8 @@
   "category": "語町",
   "where": "戸",
   "keywords": "球風光",
-  "note": "html-notes-one-point"
+  "note": "html-notes-one-point",
+  "series": "旅"
  },
  {
   "file": "tennis-02.jpg",
@@ -547,7 +597,8 @@
   "category": "語町",
   "where": "戸",
   "keywords": "球黄首",
-  "note": "html-notes-one-point"
+  "note": "html-notes-one-point",
+  "series": "旅"
  },
  {
   "file": "rainbow-toyosu-20261013.jpg",
@@ -565,7 +616,8 @@
   "category": "町",
   "where": "京",
   "keywords": "鯖寿車昼",
-  "note": "html-notes-lacollina"
+  "note": "html-notes-lacollina",
+  "series": "旅"
  },
  {
   "file": "lacollina-01.jpg",
@@ -574,7 +626,8 @@
   "category": "町市",
   "where": "近",
   "keywords": "草屋雨菓",
-  "note": "html-notes-lacollina"
+  "note": "html-notes-lacollina",
+  "series": "旅"
  },
  {
   "file": "lacollina-02.jpg",
@@ -583,7 +636,8 @@
   "category": "市町",
   "where": "近",
   "keywords": "工硝焼人",
-  "note": "html-notes-lacollina"
+  "note": "html-notes-lacollina",
+  "series": "旅"
  },
  {
   "file": "lacollina-03.jpg",
@@ -592,7 +646,8 @@
   "category": "町語",
   "where": "近",
   "keywords": "型木菓憶",
-  "note": "html-notes-lacollina"
+  "note": "html-notes-lacollina",
+  "series": "旅"
  },
  {
   "file": "lacollina-04.jpg",
@@ -601,7 +656,8 @@
   "category": "町",
   "where": "近",
   "keywords": "焼菓茶",
-  "note": "html-notes-lacollina"
+  "note": "html-notes-lacollina",
+  "series": "旅"
  },
  {
   "file": "omihachiman-01.jpg",
@@ -610,7 +666,8 @@
   "category": "語町",
   "where": "近",
   "keywords": "索山乗今",
-  "note": "html-notes-sunday-at-one"
+  "note": "html-notes-sunday-at-one",
+  "series": "旅"
  },
  {
   "file": "omihachiman-02.jpg",
@@ -619,7 +676,8 @@
   "category": "町",
   "where": "近",
   "keywords": "湖雲山景",
-  "note": "html-notes-sunday-at-one"
+  "note": "html-notes-sunday-at-one",
+  "series": "旅"
  },
  {
   "file": "omihachiman-03.jpg",
@@ -628,7 +686,8 @@
   "category": "町語",
   "where": "近",
   "keywords": "水郷田路",
-  "note": "html-notes-sunday-at-one"
+  "note": "html-notes-sunday-at-one",
+  "series": "旅"
  },
  {
   "file": "omihachiman-04.jpg",
@@ -637,7 +696,8 @@
   "category": "語町",
   "where": "近",
   "keywords": "案寺山縁",
-  "note": "html-notes-sunday-at-one"
+  "note": "html-notes-sunday-at-one",
+  "series": "旅"
  },
  {
   "file": "shizugatake-01.jpg",
@@ -646,7 +706,8 @@
   "category": "語町",
   "where": "賤",
   "keywords": "縁言発宿",
-  "note": "html-notes-back-door"
+  "note": "html-notes-back-door",
+  "series": "旅"
  },
  {
   "file": "shizugatake-02.jpg",
@@ -655,7 +716,8 @@
   "category": "町語",
   "where": "賤",
   "keywords": "昇湖空",
-  "note": "html-notes-back-door"
+  "note": "html-notes-back-door",
+  "series": "旅"
  },
  {
   "file": "shizugatake-03.jpg",
@@ -664,7 +726,8 @@
   "category": "町",
   "where": "賤",
   "keywords": "湖頂景光",
-  "note": "html-notes-back-door"
+  "note": "html-notes-back-door",
+  "series": "旅"
  },
  {
   "file": "shizugatake-04.jpg",
@@ -673,7 +736,8 @@
   "category": "町語",
   "where": "賤",
   "keywords": "戦図箱史",
-  "note": "html-notes-back-door"
+  "note": "html-notes-back-door",
+  "series": "旅"
  },
  {
   "file": "otobutai-01.jpg",
@@ -682,7 +746,8 @@
   "category": "町語",
   "where": "京",
   "keywords": "舞席道音",
-  "note": "html-notes-otobutai"
+  "note": "html-notes-otobutai",
+  "series": "旅"
  },
  {
   "file": "otobutai-02.jpg",
@@ -691,7 +756,8 @@
   "category": "語町",
   "where": "京",
   "keywords": "温情袋",
-  "note": "html-notes-otobutai"
+  "note": "html-notes-otobutai",
+  "series": "旅"
  },
  {
   "file": "otobutai-03.jpg",
@@ -700,7 +766,8 @@
   "category": "町",
   "where": "京",
   "keywords": "瓢弁食",
-  "note": "html-notes-otobutai"
+  "note": "html-notes-otobutai",
+  "series": "旅"
  },
  {
   "file": "otobutai-04.jpg",
@@ -709,7 +776,8 @@
   "category": "町語",
   "where": "京",
   "keywords": "堂月青音",
-  "note": "html-notes-otobutai"
+  "note": "html-notes-otobutai",
+  "series": "旅"
  },
  {
   "file": "nara-01.jpg",
@@ -718,7 +786,8 @@
   "category": "町語",
   "where": "奈",
   "keywords": "鹿車待",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "nara-02.jpg",
@@ -727,7 +796,8 @@
   "category": "町",
   "where": "奈",
   "keywords": "粥朝膳",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "nara-03.jpg",
@@ -736,7 +806,8 @@
   "category": "町語",
   "where": "奈",
   "keywords": "認約史間",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "nara-04.jpg",
@@ -745,7 +816,8 @@
   "category": "町市",
   "where": "奈",
   "keywords": "旅群博",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "nara-05.jpg",
@@ -754,7 +826,8 @@
   "category": "町語",
   "where": "奈",
   "keywords": "画親子美",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "nara-06.jpg",
@@ -763,7 +836,8 @@
   "category": "町",
   "where": "奈",
   "keywords": "柿寿車昼",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "osaka-01.jpg",
@@ -772,7 +846,8 @@
   "category": "町",
   "where": "阪",
   "keywords": "城堀櫓",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "osaka-02.jpg",
@@ -781,7 +856,8 @@
   "category": "町",
   "where": "阪",
   "keywords": "麦泡高",
-  "note": "html-notes-home-a-day-early"
+  "note": "html-notes-home-a-day-early",
+  "series": "旅"
  },
  {
   "file": "noma-dojo-monogatari.jpg",
@@ -790,7 +866,8 @@
   "category": "語",
   "where": "東",
   "keywords": "剣書床道",
-  "note": "html-notes-father-soichi"
+  "note": "html-notes-father-soichi",
+  "series": "手向"
  },
  {
   "file": "recent_roses_july2026.jpg",
@@ -815,7 +892,8 @@
   "category": "町",
   "where": "東",
   "keywords": "花春色薔",
-  "note": "html-notes-authentication"
+  "note": "html-notes-authentication",
+  "series": "手向"
  },
  {
   "file": "Anthroslan202605.png",
@@ -1104,6 +1182,7 @@
   "category": "語町",
   "where": "東",
   "keywords": "剣父床道継",
-  "note": "html-notes-father-soichi"
+  "note": "html-notes-father-soichi",
+  "series": "手向"
  }
 ]

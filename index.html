@@ -56,6 +56,23 @@
     z-index: 10;
   }
 
+  .filter-bar { flex-direction: column; align-items: stretch; gap: 10px; }
+  .filter-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .search { flex: 1; min-width: 160px; max-width: 280px; height: 36px; padding: 0 14px; border-radius: 18px;
+    border: 0.5px solid rgba(0,0,0,.18); font: inherit; font-size: 14px; background: #fff; }
+  .place-btn { height: 34px; min-width: 34px; padding: 0 11px; border-radius: 17px; border: 0.5px solid rgba(0,0,0,.18);
+    background: #fff; color: var(--text); font-family: inherit; font-size: 15px; cursor: pointer; }
+  .place-btn small { font-size: 11px; color: var(--muted); margin-left: 3px; }
+  .place-btn.active { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .place-btn.active small { color: #ccc; }
+  .place-btn.series { font-weight: 500; }
+  .kanji-chip { height: 40px; min-width: 40px; border-radius: 6px; border: none; background: var(--text); color: var(--bg);
+    font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: 22px; cursor: pointer; }
+  .hint { font-size: 12px; color: var(--muted); }
+  .pic-kw { display: flex; flex-wrap: wrap; gap: 2px; }
+  .kw { border: none; background: none; padding: 2px 5px; border-radius: 4px; font: inherit; color: inherit; cursor: pointer; }
+  .kw:hover { background: rgba(0,0,0,.06); }
+  .kw.on { background: var(--text); color: var(--bg); }
   .filter-label { font-size: 14px; color: var(--muted); letter-spacing: 0.08em; margin-right: 6px; }
 
   .cat-btn {
@@ -170,7 +187,7 @@
 
   @media (max-width: 600px) {
     header { padding: 1.5rem 1rem 1rem; }
-    .filter-bar { padding: 1rem; }
+    .filter-bar { padding: 1rem; position: static; }
     .gallery { padding: 1rem; columns: 1 280px; column-gap: 12px; }
   }
 </style>
@@ -192,13 +209,18 @@
 </header>
 
 <div class="filter-bar">
-  <span class="filter-label">絞り込み</span>
+ <div class="filter-row">
+  <span class="filter-label">色</span>
   <button class="cat-btn btn-認 active" data-cat="認" onclick="toggleFilter('認')">認</button>
   <button class="cat-btn btn-市 active" data-cat="市" onclick="toggleFilter('市')">市</button>
   <button class="cat-btn btn-語 active" data-cat="語" onclick="toggleFilter('語')">語</button>
   <button class="cat-btn btn-町 active" data-cat="町" onclick="toggleFilter('町')">町</button>
   <button class="btn-all" onclick="resetFilter()">すべて</button>
+  <input class="search" id="q" type="search" placeholder="言葉・漢字でさがす" oninput="render()">
   <span class="count" id="count"></span>
+ </div>
+ <div class="filter-row" id="places"><span class="filter-label">旅・場所</span></div>
+ <div class="filter-row" id="kanji-row" hidden><span class="filter-label">漢字</span><button class="kanji-chip" id="kanji-chip" onclick="setKanji('')"></button><span class="hint">同じ一字を持つ写真だけを表示中。もう一度押すと解除</span></div>
 </div>
 
 <div class="gallery" id="gallery"></div>
@@ -214,12 +236,23 @@
 const CAT_COLORS = { '認':'dot-認', '市':'dot-市', '語':'dot-語', '町':'dot-町' };
 let allPics = [];
 let activeFilters = new Set(['認','市','語','町']);
+let place = '', kanji = '';
+const SERIES = ['旅', '手向'];
+const PLACE_NAMES = { '東':'東京', '沖':'沖縄', '近':'近江八幡', '京':'京都', '奈':'奈良', '賤':'賤ヶ岳', '阪':'大阪', '戸':'松戸',
+  '幕':'幕張', '富':'富士', '松':'松江', '倫':'ロンドン', '那':'那須', '熱':'熱海', '横':'横浜', '軽':'軽井沢' };
+const esc = s => String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 async function init() {
   try {
     const res = await fetch('./picture-index.json');
     allPics = await res.json();
     allPics.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+    buildPlaces();
+    const q = new URLSearchParams(location.search);
+    if (q.get('cat') && CAT_COLORS[q.get('cat')]) activeFilters = new Set([q.get('cat')]);
+    place = q.get('where') || '';
+    kanji = q.get('kanji') || '';
+    sync();
     render();
   } catch(e) {
     document.getElementById('gallery').innerHTML = '<div style="padding:2rem;color:#999;">画像リストを読み込めませんでした。</div>';
@@ -228,9 +261,14 @@ async function init() {
 
 function render() {
   const gallery = document.getElementById('gallery');
+  const term = document.getElementById('q').value.trim();
   const filtered = allPics.filter(p => {
     const cats = (p.category || '').split('');
-    return cats.some(c => activeFilters.has(c));
+    if (!cats.some(c => activeFilters.has(c))) return false;
+    if (place && p.where !== place && p.series !== place) return false;
+    if (kanji && !(p.keywords || '').includes(kanji)) return false;
+    if (term && !((p.title || '') + (p.keywords || '')).includes(term)) return false;
+    return true;
   });
 
   document.getElementById('count').textContent = filtered.length + ' 枚';
@@ -240,7 +278,7 @@ function render() {
     const cats = (p.category || '').split('');
     const dots = cats.map(c => `<div class="cat-dot ${CAT_COLORS[c] || ''}" title="${c}">${c}</div>`).join('');
     const where = p.where ? `<span class="pic-where">${p.where}</span>` : '';
-    const kw = p.keywords ? `<div class="pic-kw">${p.keywords.split('').join(' ')}</div>` : '';
+    const kw = p.keywords ? `<div class="pic-kw">${Array.from(p.keywords).map(k => `<button class="kw${k === kanji ? ' on' : ''}" onclick="event.stopPropagation();setKanji('${esc(k)}')">${esc(k)}</button>`).join('')}</div>` : '';
     const encFile = encodeURIComponent(p.file);
     return `<div class="pic" onclick="openLightbox(${i})">
       <img data-src="./${encFile}" alt="${p.title||''}" class="lazy-img">
@@ -302,16 +340,50 @@ function toggleFilter(cat) {
   } else {
     activeFilters.add(cat);
   }
-  document.querySelectorAll('.cat-btn').forEach(btn => {
-    btn.classList.toggle('active', activeFilters.has(btn.dataset.cat));
-  });
+  sync();
   render();
 }
 
 function resetFilter() {
   activeFilters = new Set(['認','市','語','町']);
-  document.querySelectorAll('.cat-btn').forEach(btn => btn.classList.add('active'));
-  render();
+  place = ''; kanji = ''; document.getElementById('q').value = '';
+  sync(); render();
+}
+
+function buildPlaces() {
+  const box = document.getElementById('places'), count = {};
+  allPics.forEach(p => {
+    if (p.where) count[p.where] = (count[p.where] || 0) + 1;
+    if (p.series) count[p.series] = (count[p.series] || 0) + 1;
+  });
+  SERIES.filter(k => count[k]).concat(Object.keys(count).filter(k => !SERIES.includes(k)).sort((a, b) => count[b] - count[a]))
+    .forEach(k => {
+      const b = document.createElement('button');
+      b.className = 'place-btn' + (SERIES.includes(k) ? ' series' : '');
+      b.dataset.place = k; b.title = PLACE_NAMES[k] || k;
+      b.innerHTML = esc(k) + '<small>' + count[k] + '</small>';
+      b.onclick = () => { place = (place === k) ? '' : k; sync(); render(); };
+      box.appendChild(b);
+    });
+}
+
+function setKanji(k) {
+  kanji = (kanji === k) ? '' : k;
+  sync(); render();
+  if (kanji) window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function sync() {
+  document.querySelectorAll('.cat-btn').forEach(btn => btn.classList.toggle('active', activeFilters.has(btn.dataset.cat)));
+  document.querySelectorAll('.place-btn').forEach(btn => btn.classList.toggle('active', btn.dataset.place === place));
+  const row = document.getElementById('kanji-row');
+  row.hidden = !kanji;
+  document.getElementById('kanji-chip').textContent = kanji;
+  const params = new URLSearchParams();
+  if (activeFilters.size === 1) params.set('cat', [...activeFilters][0]);
+  if (place) params.set('where', place);
+  if (kanji) params.set('kanji', kanji);
+  history.replaceState(null, '', params.toString() ? '?' + params : location.pathname);
 }
 
 init();

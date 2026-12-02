@@ -321,8 +321,10 @@ function openLightbox(i) {
   cap.textContent = p.title || '';
   if (p.note) {
     const a = document.createElement('a');
-    a.href = 'https://notes.digiterior.net/' + p.note;
-    a.textContent = 'この写真のコラムを読む →';
+    a.href = /^https?:/.test(p.note) ? p.note : 'https://notes.digiterior.net/' + p.note;
+    const ext = /^https?:/.test(p.note);
+    a.textContent = ext && p.note.includes('note.com') ? 'note のコラムを読む →' : 'この写真のコラムを読む →';
+    if (ext) { a.target = '_blank'; a.rel = 'noopener'; }
     a.addEventListener('click', e => e.stopPropagation());
     cap.appendChild(document.createElement('br'));
     cap.appendChild(a);
